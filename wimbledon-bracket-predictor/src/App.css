@@ -1,0 +1,274 @@
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #071a0d;
+}
+
+/* ---------- App header ---------- */
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 10px 20px;
+  background: linear-gradient(180deg, #0a2414 0%, #071a0d 100%);
+  border-bottom: 2px solid #006633;
+  flex: 0 0 auto;
+}
+
+.app-header__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.app-header__logo {
+  font-size: 28px;
+}
+
+.app-header__title {
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 1.2;
+  color: #f4f8f5;
+}
+
+.app-header__title small {
+  display: block;
+  font-weight: 400;
+  font-size: 11px;
+  color: #8fbf9f;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.app-header__tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.tab-btn {
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: 1px solid #1c4a28;
+  background: #0f2b18;
+  color: #cfe8d6;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.tab-btn:hover {
+  filter: brightness(1.2);
+}
+
+.tab-btn--active {
+  background: #54006b;
+  border-color: #8a2fae;
+  color: #fff;
+}
+
+.app-header__right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.champion-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #5a3c00;
+  border: 1px solid #c8a028;
+  color: #ffe8a8;
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: 0 0 10px rgba(200, 160, 40, 0.6);
+  white-space: nowrap;
+}
+
+.champion-badge__trophy {
+  font-size: 16px;
+}
+
+.reset-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid #6b1f1f;
+  background: #2b0f0f;
+  color: #f3c9c9;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  filter: brightness(1.25);
+}
+
+/* ---------- Finalist bar ---------- */
+
+.finalist-bar {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 20px;
+  background: #0c1f12;
+  border-bottom: 1px solid #1c4a28;
+  font-size: 14px;
+}
+
+.finalist-bar__label {
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: #8fbf9f;
+  font-weight: 700;
+}
+
+.finalist-bar__slot {
+  font-weight: 600;
+  color: #f4f8f5;
+}
+
+.finalist-bar__vs {
+  color: #6b9978;
+  font-size: 12px;
+}
+
+/* ---------- Bracket scroll area ---------- */
+
+.bracket-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  position: relative;
+}
+
+.round-header {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #09200f;
+  border-bottom: 1px solid #1c4a28;
+}
+
+.round-header__spacer {
+  flex: 0 0 32px;
+}
+
+.round-header__cell {
+  flex: 0 0 auto;
+  padding: 10px 0;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #cfe8d6;
+}
+
+.bracket-body {
+  display: flex;
+}
+
+.quarter-gutter {
+  position: relative;
+  flex: 0 0 32px;
+}
+
+.quarter-gutter__label {
+  position: absolute;
+  left: 0;
+  width: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #54006b;
+  border-top: 1px dashed #1c4a28;
+}
+
+.bracket-columns {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.connectors {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.connectors line {
+  stroke: #1c4a28;
+  stroke-width: 2;
+}
+
+.player-card-slot {
+  position: absolute;
+  width: 166px;
+  height: 27px;
+}
+
+/* ---------- Footer legend ---------- */
+
+.legend {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 8px 20px;
+  background: #09200f;
+  border-top: 1px solid #1c4a28;
+  font-size: 12px;
+  color: #cfe8d6;
+}
+
+.legend__item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend__swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.legend__swatch--unseeded {
+  background: #0f2b18;
+  border: 1px solid #1c4a28;
+}
+
+.legend__swatch--seeded {
+  background: #2a0842;
+  border: 1px solid #6030a0;
+}
+
+.legend__swatch--wildcard {
+  background: #1a0050;
+  border: 1px solid #6030a0;
+}
+
+.legend__swatch--winner {
+  background: #5a3c00;
+  border: 1px solid #c8a028;
+}
+
+.legend__note {
+  margin-left: auto;
+  color: #8fbf9f;
+}

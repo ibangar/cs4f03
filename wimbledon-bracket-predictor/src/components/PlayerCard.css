@@ -1,0 +1,107 @@
+.player-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 6px;
+  border-radius: 3px;
+  border: 1px solid transparent;
+  overflow: hidden;
+  white-space: nowrap;
+  line-height: 1.2;
+  user-select: none;
+}
+
+.player-card--empty {
+  background: #0a1f10;
+  border: 1px dashed #1c4a28;
+  color: #4a6a52;
+  font-size: 10px;
+  justify-content: center;
+}
+
+.player-card--unseeded {
+  background: #0f2b18;
+  border-color: #1c4a28;
+  color: #d7ecdb;
+}
+
+.player-card--seeded {
+  background: #2a0842;
+  border-color: #6030a0;
+  color: #ecdcf7;
+}
+
+.player-card--wildcard {
+  background: #1a0050;
+  border-color: #6030a0;
+  color: #ecdcf7;
+}
+
+.player-card--winner {
+  background: #5a3c00;
+  border-color: #c8a028;
+  color: #ffe9a8;
+  box-shadow: 0 0 6px rgba(200, 160, 40, 0.85);
+}
+
+.player-card--loser {
+  opacity: 0.5;
+}
+
+.player-card--clickable {
+  cursor: pointer;
+}
+
+.player-card--clickable:hover {
+  filter: brightness(1.35);
+}
+
+.player-card--clickable:focus-visible {
+  outline: 2px solid #ffe9a8;
+  outline-offset: 1px;
+}
+
+.player-card__flag {
+  flex: 0 0 auto;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.player-card__info {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.player-card__name {
+  font-size: 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.player-card__name--bold {
+  font-weight: 700;
+}
+
+.player-card__seed {
+  font-weight: 700;
+  margin-right: 2px;
+}
+
+.player-card__check {
+  color: #ffe9a8;
+}
+
+.player-card__country {
+  font-size: 8px;
+  opacity: 0.75;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
